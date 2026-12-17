@@ -1,4 +1,3 @@
-// LLM Generated Code Begins
 #include "cshark.h"
 
 // cleanup: signal handler (Ctrl+C) sets flag to stop capture loop
@@ -142,4 +141,3 @@ void list_devices(pcap_if_t **alldevs) {
         printf("\n");
     }
 }
-// LLM Generated Code Ends

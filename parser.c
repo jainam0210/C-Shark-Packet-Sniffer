@@ -1,4 +1,3 @@
-// LLM Generated Code Begins
 // Core parser implementation and shared globals
 #include "cshark.h"
 
@@ -126,4 +125,3 @@ void parse_udp(const u_char *packet, int len) {
 
     print_payload(packet + sizeof(struct udphdr), len - sizeof(struct udphdr));
 }
-// LLM Generated Code Ends

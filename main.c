@@ -1,4 +1,3 @@
-// LLM Generated Code Begins
 #include "cshark.h"
 
 // main: parse device list, show menu, dispatch user choices
@@ -79,4 +78,3 @@ exit_loop:
     free(dev_name);
     return 0;
 }
-// LLM Generated Code Ends

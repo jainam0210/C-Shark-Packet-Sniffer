@@ -1,5 +1,3 @@
-// LLM Generated Code Begins
-
 // Central project header: types, constants and prototypes.
 #ifndef CSHARK_H
 #define CSHARK_H
@@ -73,4 +71,3 @@ void list_devices(pcap_if_t **alldevs);
 
 #endif // CSHARK_H
 
-// LLM Generated Code Ends

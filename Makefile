@@ -1,4 +1,3 @@
-# LLM Generated Code Begins
 # Makefile for C-Shark (Multi-file version)
 
 # Compiler and flags
@@ -31,4 +30,3 @@ $(TARGET): $(OBJ)
 # Clean rule
 clean:
 	rm -f $(TARGET) $(OBJ)
-# LLM Generated Code Ends
