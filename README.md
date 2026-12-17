@@ -133,10 +133,4 @@ The program will list interfaces, prompt for a selection, and present the main m
 
 - If packet decoding seems wrong for certain packets, capture with Wireshark on the same interface to compare. The binary output is meant for quick terminal inspection, not protocol-complete parsing.
 
-## Contact / Next steps
-
-- If you want: I can add a small README section showing exact example output from a captured session, add unit tests for parsing small synthetic packets, or extend filters to accept arbitrary BPF expressions typed by the user.
-
----
-Created from the current code in this repository — verifies which parts of the assignment are implemented and documents how to use the program.
 
